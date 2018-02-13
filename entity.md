@@ -10,6 +10,7 @@ Entity は，プレイアブルキャラクターやNPCといったキャラク�
 |Entity|全てのEntityの基底クラス．|
 |SpriteEntity|スプライトを描画するエンティティ．|
 |LivableEntity|重力の影響を受ける SpriteEntity．|
+|FlyableEntity|飛行できる LivableEntity．|
 |NpcBehaviour|NPC．|
 |PlayerController|プレイアブルエンティティ．|
 |EnemyEntity|敵対エンティティ．|
