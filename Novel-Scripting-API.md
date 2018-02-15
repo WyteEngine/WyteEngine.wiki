@@ -67,11 +67,11 @@ Wyte 固有機能にアクセスするためのNovel API．
 
 未実装のものもまだあります．
 
-- [Player API](api-player) - プレイヤー制御
-- [Interface API](api-ui) - UI制御
-- [Camera API](api-camera) - カメラ制御
-- [Map API](api-map) - マップ制御
-- [Sprite API][api-sprite] - スプライト制御
-- [Sound API][api-audio] - オーディオ制御
-- [Flag API](api-flag) - フラグ管理
-- [Item API](api-item) - アイテム管理
+- [Player API](Player-API) - プレイヤー制御
+- [Interface API](Interface-API) - インターフェイス遷移，制御
+- [Camera API](Camera-API) - カメラ制御
+- [Map API](Map-API) - マップ制御
+- [Sprite API](Sprite-API) - スプライト管理，制御
+- [Audio API](Audio-API) - オーディオ制御
+- [Flag API](Flag-API) - フラグ管理
+- [Item API](Item-API) - アイテム管理
