@@ -5,8 +5,6 @@ If you help me with writing English one, 　I very welcome you!.</strong>
 
 Wyte Engine は， Unity 上で構築された，2Dで，横視点なアクションアドベンチャーゲーム，あるいはアクションRPGゲームのためのエンジンです．
 
-## 目次
+現在はアルファ版を開発しています．ベータリリースの公開日は未定です．
 
-- [Novel Script](Novel)
-- [IDの命名規則](id-naming-rule)
-- [WyteEngine API](api)
+右のメニューから各ページに移動できます．
