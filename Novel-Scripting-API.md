@@ -1,12 +1,20 @@
-# Novel Scripting API
-
-イベントの演出に欠かせない，強力で，なおかつ簡潔に設計されたAPI.
+WyteEngine Novel Scripting APIは，あらゆるイベントの演出を，強力で，なおかつシンプルに実装できるようデザインされたAPIです．
 
 ## Novel ビルトインコマンド
-Wyte Engine に実装された Novel ランタイムで予め実装されているコマンド．制御構文の実装などを実現する．
+ランタイム上で既に定義されているコマンド．主に制御構文を含みます．
 
 ### `+goto <#label>`
 指定したラベルにジャンプする．
+
+例
+```
+:やあ！僕はNovelだよ！
++goto #jump
+:この部分は実行されないよ！
+
+#jump
+:この部分は実行されるよ！
+```
 
 ### `+gosub <#label>`
 指定したラベルのサブルーチンを呼ぶ．
@@ -15,14 +23,44 @@ Wyte Engine に実装された Novel ランタイムで予め実装されてい�
 ### `+return`
 サブルーチンの実行を完了し， 呼び出し元まで戻る．
 
+例
+```
+:また会ったね！Novelだよ！
++gosub #sub
+:上であいうえお！って喋ったよ！
++end
+
+#sub
+    :あいうえお！
++return
+```
+
 ### `+wait <time>`
 timeに指定した秒単位の時間だけ，待機する．
+
+例
+```
+:また君じゃないか！僕のことが好きなのかい？
++wait 5
+:何か言ってよ...(´・ω・`)
+```
 
 ### `+end`
 スクリプトの実行を停止する．
 
+例
+```
+:やあ僕のハｎ
++end
+```
+
 ### `[sprite_tag]+debug [args...]`
 任意のタグと引数をそのまま，Unity コンソールに出力するデバッグコマンド． Wyte Engine 開発者向けデバッグコマンドなので，実用性はない．
+
+例
+```
+novel+debug foo, "bar"
+```
 
 ## Wyte Engine API
 Wyte 固有機能にアクセスするためのNovel API．
@@ -37,9 +75,3 @@ Wyte 固有機能にアクセスするためのNovel API．
 - [Sound API][api-audio] - オーディオ制御
 - [Flag API](api-flag) - フラグ管理
 - [Item API](api-item) - アイテム管理
-
-### `[sprite_tag]+say <text>`
-textをメッセージボックスで出力する．sprite_tagが指定されると，その人物のセリフになる．
-`[sprite_tag]:<text>` という風に書くこともできる．
-
-<small>ここらへん要追記</small>
