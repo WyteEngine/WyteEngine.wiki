@@ -1,9 +1,10 @@
 # 機能
-- [フラグ](flag)
-- [Novel Script](novel)
-- [Sprite](sprite)
-- [Entity](entity)
-- [Tilemap](tilemap)
+- [フラグ](フラグ管理システム)
+- [Novel Script](Novel-Script)
+- [Sprite](スプライト)
+- [Entity](エンティティ)
+- [Tilemap](マップ)
 
 # [API](api)
-- [Novel API](api-novel)
+- [Novel API](Novel-Scripting-API)
+- [C# API](CSharp-Extension-API)
