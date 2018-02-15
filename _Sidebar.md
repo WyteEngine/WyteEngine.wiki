@@ -8,6 +8,8 @@
 
 # [API](api)
 - [Scripting API](Novel-Scripting-API)
+
+  - [ビルトインコマンド](Novel-Statement)
   - [Player](Player-API)
   - [Interface](Interface-API)
   - [Camera](Camera-API)
