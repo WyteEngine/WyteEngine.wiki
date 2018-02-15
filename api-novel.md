@@ -25,22 +25,21 @@ timeに指定した秒単位の時間だけ，待機する．
 任意のタグと引数をそのまま，Unity コンソールに出力するデバッグコマンド． Wyte Engine 開発者向けデバッグコマンドなので，実用性はない．
 
 ## Wyte Engine API
-Wyte 固有機能にアクセスするためのコマンド．
+Wyte 固有機能にアクセスするためのNovel API．
+
+未実装のものもまだあります．
+
+- [Player API](api-player) - プレイヤー制御
+- [Interface API](api-ui) - UI制御
+- [Camera API](api-camera) - カメラ制御
+- [Map API](api-map) - マップ制御
+- [Sprite API][api-sprite] - スプライト制御
+- [Sound API][api-audio] - オーディオ制御
+- [Flag API](api-flag) - フラグ管理
+- [Item API](api-item) - アイテム管理
 
 ### `[sprite_tag]+say <text>`
 textをメッセージボックスで出力する．sprite_tagが指定されると，その人物のセリフになる．
 `[sprite_tag]:<text>` という風に書くこともできる．
 
 <small>ここらへん要追記</small>
-
-### `<sprite_tag>+spset <id>, [<x>, <y>]`
-スプライトを設置します． id はそのスプライトのアニメーションID， xとyはそれぞれ位置です．デフォルトで0, 0に移動します．
-
-### `<sprite_tag>+spofs <x>, <y>[, <time>[, <linear/easein/easeout/easeinout>]]`
-スプライトを移動します． time を指定すると補完移動を行います．第4引数の値によって移動方法を変更できます．デフォルトはlinearです．
-
-### `<sprite_tag>+spclr`
-スプライトを削除します．
-
-### `<sprite_tag>+speve <on/off>[, <label>, <mode>]`
-スプライトにイベントを登録します．
