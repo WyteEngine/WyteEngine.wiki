@@ -1,9 +1,10 @@
 # 機能
 - [フラグ管理](フラグ管理システム)
-- [Novel Script](Novel-Script)
 - [スプライト](スプライト)
+- [Wyte Animation](Wyte-Animation)
 - [エンティティ](エンティティ)
 - [マップ](マップ)
+- [Novel Script](Novel-Script)
 
 # [API](api)
 - [Scripting API](Novel-Scripting-API)
