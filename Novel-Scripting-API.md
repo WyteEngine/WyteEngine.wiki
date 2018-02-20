@@ -1,5 +1,7 @@
 WyteEngine Novel Scripting APIは，あらゆるイベントの演出を，強力で，なおかつシンプルに実装できるようデザインされたAPIです．
 
+----
+
 - [ビルトインコマンド](Novel-Statement) - Novel のビルトインコマンド
 - [Player API](Player-API) - プレイヤー制御
 - [Interface API](Interface-API) - インターフェイス遷移，制御
