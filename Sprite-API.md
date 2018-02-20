@@ -13,7 +13,7 @@ boy+spofs 40, 0
 
 ## リファレンス
 
-<p style="background-color: yellow; color: red"><b>この API は策定段階のものです．現在の仕様とは大きく異なりますのでご注意ください．</b></p>
+<p style="color: red"><b>この API は策定段階のものです．現在の仕様とは大きく異なりますのでご注意ください．</b></p>
 
 ### `<sprite_tag>+spset <id>, [<x>, <y>]`
 スプライトを設置します． id はそのスプライトのアニメーションID， xとyはそれぞれ位置です．デフォルトで0, 0に移動します．
