@@ -4,6 +4,7 @@
 - [Wyte Animation](Wyte-Animation)
 - [エンティティ](エンティティ)
 - [マップ](マップ)
+- [コンポーネント](Components)
 - [Novel Script](Novel-Script)
 
 # [API](api)
