@@ -1,7 +1,7 @@
 # Wyte Engine の Wiki へようこそ！
 
 <strong>Note: I'm sorry there are only Japanese documents of Wyte Engine. <br/>
-If you help me with writing English one, 　I very welcome you!.</strong>
+If you help me with writing English one, I very welcome you!</strong>
 
 Wyte Engine は， Unity 上で構築された，2Dで，横視点なアクションアドベンチャーゲーム，あるいはアクションRPGゲームのためのエンジンです．
 
