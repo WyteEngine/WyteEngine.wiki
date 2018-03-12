@@ -6,6 +6,7 @@
 - [マップ](マップ)
 - [コンポーネント](Components)
 - [Novel Script](Novel-Script)
+- [書式付きテキストシステム](書式付きテキストシステム)
 
 # [API](api)
 - [Scripting API](Novel-Scripting-API)
