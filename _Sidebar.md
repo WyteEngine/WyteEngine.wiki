@@ -16,10 +16,14 @@
   - [Interface](Interface-API)
   - [Camera](Camera-API)
   - [Map](Map-API)
+  - [Tile](Tile-API)
   - [Sprite](Sprite-API)
   - [Audio](Audio-API)
   - [Flag](Flag-API)
   - [Item](Item-API)
+  ----
+  - [Tips](Tips)
+
 - [Extension API](CSharp-Extension-API)
   - [Event Handler](EventHandler-API)
   - [Debugger](Debugger-API)
