@@ -1,3 +1,8 @@
+# はじめに
+- [Wyte Engineとは？](Wyte-Engineとは？)
+- [今後の予定](今後の予定)
+<!-- - [始め方(まだ書いていません)](始め方)-->
+
 # 機能
 - [フラグ管理](フラグ管理システム)
 - [スプライト](スプライト)
@@ -22,8 +27,10 @@
   - [Flag](Flag-API)
   - [Item](Item-API)
   ----
-  - [Tips](Tips)
+<!--  - [Tips](Tips) -->
 
-- [Extension API](CSharp-Extension-API)
+<!--
+  - [Extension API](CSharp-Extension-API)
   - [Event Handler](EventHandler-API)
   - [Debugger](Debugger-API)
+-->
