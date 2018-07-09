@@ -41,5 +41,9 @@ Flag APIでは，フラグのオンオフ切り替え，分岐などをサポー
 ### `<flag_name>+onaflag [goto/gosub,] <#on_label>, <#off_label>`
 エリアフラグのオンオフに応じて分岐を行います．引数は上記の `onflag` コマンドと同様です．
 
+----
+
 ### `+clearallflags`
 種類を問わず，すべてのフラグを初期化します．
+
+引数はありません．
