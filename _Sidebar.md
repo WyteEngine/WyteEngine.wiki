@@ -12,6 +12,7 @@
 - [コンポーネント](Components)
 - [Novel Script](Novel-Script)
 - [書式付きテキストシステム](書式付きテキストシステム)
+- [ローカライズ](ローカライズ)
 
 # [API](api)
 - [Scripting API](Novel-Scripting-API)
